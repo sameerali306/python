@@ -1,7 +1,9 @@
-list =["sameer ali ","faria hussain","zainab khan",12,True,False,"sameer ali"]
-print(list[2])
-print(list[:4])
-print(list[4:])
-print(list[1:5])
-print(list[-1])
-print(list[-4:-1])
+tech_items = ["laptop", "smartphone", "headphones", "keyboard", "mouse", "monitor", "webcam"]
+print(tech_items[0])
+print(tech_items[3])
+print(tech_items[-1])
+print(tech_items[-2])
+print(tech_items[2:5])
+print(tech_items[:3])
+print(tech_items[4:])
+print(tech_items[-2:])
