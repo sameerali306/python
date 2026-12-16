@@ -1,20 +1,13 @@
-# we can extract the data from tuple and paack it into anather variable
-fruits="orange","banana","charry"
-(green,yellow,red)=fruits
-print(green)
-print(yellow)
-print(red)
-
-#we can add the first and second vaue to varaible var1 var2 and the rest of the value to var3
-element="sameer ali","faria hussain","charry",True,False,12,20
-(var1,var2,*var3)=element
-print(var1)
-print(var2)
-print(var3)
-
-#if we add the asterisk to the middle of any variable the pthon assign the value to it until the varibale left to fit the other value
-items="sameer ali","faria hussain","apple",True,False,12,17,"python"
-(first,*second ,third)=items
-print(first)
-print(second)
-print(third)
+# unpacking the tuple mean extracting the value from the tuple and assigning it to the variable
+mytuple=("apple","banana","cherry")
+(a,b,c)=mytuple
+print(a) # Output: apple
+print(b) # Output: banana
+print(c) # Output: cherry
+# if the number of the variable are less than the number of the value in the tuple then we can use * to assign the remmaining value to a variable
+mytuple1=("apple","banana","cherry","orange","kiwi")
+(a,b,*c)=mytuple1 # using * to assign the remaining values to a variable
+print(c)
+mytuple2=("apple","banana","cherry","orange","kiwi")
+(a,*b,c)=mytuple2 # using * to assign the remaining values to a variable
+print(a,b,c)
