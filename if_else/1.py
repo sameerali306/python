@@ -6,7 +6,7 @@ marks=40
 
 print("pass...") if marks>50 else print("fail...")        
 
-a=10
+a=15
 b=20
 bigger=a if a>b else b;
 print("the bigger number is :",bigger)
