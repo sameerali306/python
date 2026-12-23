@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sameer Ali — Full-Stack Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">Sameer<span>.dev</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-container">
+      <div class="hero-content reveal">
+        <span class="badge"><i class="fas fa-circle"></i> Available for Freelance & Full-Time</span>
+        <h1>Hi, I'm <span class="gradient-text">Sameer Ali</span></h1>
+        <h2 class="typing-line">I am a <span id="typedRole"></span><span class="cursor">|</span></h2>
+        <p class="hero-description">
+          Full-Stack Web Developer with <strong>3+ years of experience</strong> building fast,
+          scalable, and modern web applications. Currently working at <strong>Techzoid</strong>
+          and passionate about turning ideas into clean, production-ready digital products.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-laptop-code"></i> View My Work
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-paper-plane"></i> Hire Me
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="tel:03555976481" title="Call Sameer"><i class="fas fa-phone"></i></a>
+          <a href="mailto:sameeraly240@gmail.com" title="Email Sameer"><i class="fas fa-envelope"></i></a>
+          <a href="https://github.com/sameerali306" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://wa.me/923555976481" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper reveal">
+        <div class="image-glow"></div>
+        <img src="1922.jpeg" alt="Sameer Ali - Full-Stack Web Developer" class="hero-image" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Crafting Digital Experiences</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm <strong>Sameer Ali</strong>, a dedicated Full-Stack Web Developer based in Gilgit, Pakistan.
+            Over the past <strong>3+ years</strong>, I have designed and developed responsive frontends,
+            robust REST APIs, and scalable database architectures for clients and teams.
+          </p>
+          <p>
+            I am a graduate of <strong>Karakoram International University (KIU), Gilgit (2022–2026)</strong>
+            and currently work at <strong>Techzoid</strong>, where I build modern web solutions using
+            React, Next.js, Node.js, Express, and MySQL.
+          </p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <i class="fas fa-user"></i>
+              <span><strong>Name:</strong> Sameer Ali</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <span><strong>Email:</strong> sameeraly240@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <span><strong>Phone:</strong> 03555976481</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-location-dot"></i>
+              <span><strong>Location:</strong> Gilgit, Pakistan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <h3>3+</h3>
+            <p>Years of Experience</p>
+          </div>
+          <div class="stat-card">
+            <h3>Techzoid</h3>
+            <p>Current Company</p>
+          </div>
+          <div class="stat-card">
+            <h3>KIU</h3>
+            <p>Graduate (2022–2026)</p>
+          </div>
+          <div class="stat-card">
+            <h3>Full-Stack</h3>
+            <p>Frontend & Backend</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills Section ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Tech Stack</span>
+        <h2 class="section-title">My Technical Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <i class="fab fa-html5" style="color: #e34f26;"></i>
+          <h3>HTML5</h3>
+          <p>Semantic & Accessible Markup</p>
+          <div class="progress-bar"><div class="progress" data-width="95%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="fab fa-css3-alt" style="color: #1572b6;"></i>
+          <h3>CSS3</h3>
+          <p>Responsive Layouts & Animations</p>
+          <div class="progress-bar"><div class="progress" data-width="92%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="fab fa-js" style="color: #f7df1e;"></i>
+          <h3>JavaScript</h3>
+          <p>ES6+, Async & DOM Mastery</p>
+          <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="fab fa-react" style="color: #61dafb;"></i>
+          <h3>React.js</h3>
+          <p>Hooks, Components & SPAs</p>
+          <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="fas fa-layer-group" style="color: #f8fafc;"></i>
+          <h3>Next.js</h3>
+          <p>SSR, Routing & Full-Stack Apps</p>
+          <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="fab fa-node-js" style="color: #339933;"></i>
+          <h3>Node.js</h3>
+          <p>Scalable Server-Side Runtime</p>
+          <div class="progress-bar"><div class="progress" data-width="88%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="fas fa-server" style="color: #94a3b8;"></i>
+          <h3>Express.js</h3>
+          <p>REST APIs & Middleware</p>
+          <div class="progress-bar"><div class="progress" data-width="88%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="fas fa-database" style="color: #00758f;"></i>
+          <h3>MySQL</h3>
+          <p>Relational Design & Queries</p>
+          <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Experience & Education Section ===== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Journey</span>
+        <h2 class="section-title">Experience & Education</h2>
+      </div>
+
+      <div class="timeline-grid">
+        <!-- Experience -->
+        <div class="timeline-column reveal">
+          <h3 class="column-title"><i class="fas fa-briefcase"></i> Experience</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-date">Present • 3+ Years Total</span>
+              <h4>Full-Stack Web Developer</h4>
+              <h5>Techzoid</h5>
+              <p>
+                Developing responsive frontends with React.js and Next.js, building secure
+                RESTful APIs with Node.js and Express.js, and managing relational databases in MySQL.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">Freelance</span>
+              <h4>Web Developer & UI Builder</h4>
+              <h5>Independent</h5>
+              <p>
+                Delivering custom business websites, booking systems, and showcase platforms
+                tailored to client requirements with clean, maintainable code.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="timeline-column reveal">
+          <h3 class="column-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-date">2022 – 2026</span>
+              <h4>Graduate</h4>
+              <h5>Karakoram International University (KIU), Gilgit</h5>
+              <p>
+                Focused on full-stack web engineering, software development fundamentals,
+                database systems, and modern programming practices.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-car-side"></i></div>
+          <h3>Intercity Car & Seat Booking App</h3>
+          <p>
+            Full-stack booking platform for Gilgit–Rawalpindi routes featuring seat selection,
+            booking management, and REST API backend integration.
+          </p>
+          <div class="project-tags">
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>MySQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/sameerali306" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-gem"></i></div>
+          <h3>AeroStone Mining & Minerals</h3>
+          <p>
+            Responsive corporate showcase website featuring an interactive mineral catalog
+            and instant quotation calculator.
+          </p>
+          <div class="project-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/sameerali306" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-icon"><i class="fas fa-boxes-stacked"></i></div>
+          <h3>Wholesale Distributor Order System</h3>
+          <p>
+            Normalized relational MySQL database and backend architecture designed to track
+            inventory, suppliers, customers, and distributor orders.
+          </p>
+          <div class="project-tags">
+            <span>MySQL</span>
+            <span>Node.js</span>
+            <span>Express</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/sameerali306" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's Build Something Great</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <a href="tel:03555976481" class="contact-card">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Phone / WhatsApp</h4>
+              <p>03555976481</p>
+            </div>
+          </a>
+
+          <a href="mailto:sameeraly240@gmail.com" class="contact-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>sameeraly240@gmail.com</p>
+            </div>
+          </a>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+            <div>
+              <h4>Location</h4>
+              <p>Gilgit, Pakistan</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> <strong>Sameer Ali</strong>. All rights reserved.</p>
+      <a href="#home" class="back-to-top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
